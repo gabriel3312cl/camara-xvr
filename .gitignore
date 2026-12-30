@@ -1,0 +1,25 @@
+# Compilación
+build/
+.gradle/
+.kotlin/
+*.apk
+*.aab
+local.properties
+
+# Secretos y firma
+.env
+.env.*
+*.keystore
+*.jks
+
+# Videos grabados con rtspProbe
+*.h264
+*.h265
+
+# Editor e índice local de CodeGraph
+.idea/
+*.iml
+.codegraph/
+
+# macOS
+.DS_Store
